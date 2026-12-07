@@ -3,7 +3,6 @@
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://python.org)
 [![React](https://img.shields.io/badge/React-18+-61DAFB.svg)](https://reactjs.org)
 [![Node.js](https://img.shields.io/badge/Node.js-16+-339933.svg)](https://nodejs.org)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Available-orange.svg)](https://isro-hackathon.onrender.com)
 
 ## 🎉 Project Overview
@@ -224,15 +223,6 @@ AQI-Prediction-System/
 └── examples/             # Usage examples
 ```
 
-### Contributing
-Please read [CONTRIBUTING.md](docs/CONTRIBUTING.md) for details on our code of conduct and the process for submitting pull requests.
-
-## 🏆 Awards & Recognition
-
-- **Winner**: Bharatiya Antariksh Hackathon 2025
-- **Innovation Award**: ISRO Space Technology Incubation
-- **Featured**: NITI Aayog AI Case Studies
-
 ## 📈 Performance Metrics
 
 ### System Performance
@@ -253,17 +243,6 @@ Please read [CONTRIBUTING.md](docs/CONTRIBUTING.md) for details on our code of c
 - **End-to-end encryption** for sensitive data
 - **Regular security audits** and penetration testing
 - **No personal data** storage without consent
-
-## 📚 Support
-
-- **Documentation**: [docs.aqi-prediction.com](https://docs.aqi-prediction.com)
-- **API Reference**: [api.aqi-prediction.com/docs](https://api.aqi-prediction.com/docs)
-- **Email**: support@aqi-prediction.com
-- **Community**: [Discord](https://discord.gg/aqi-prediction)
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## 🙏 Acknowledgments
 
